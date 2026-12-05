@@ -82,3 +82,18 @@ CI 는 Python 3.11 / 3.12 / 3.13 에서 테스트와 두 예제를 모두 실행
 ## 라이선스
 
 Apache-2.0
+
+## 노트북에서 확인
+
+```powershell
+# Windows
+.\scripts\verify.ps1
+```
+
+```bash
+# macOS / Linux
+./scripts/verify.sh
+```
+
+가상환경을 만들어 설치하고 테스트와 두 예제를 차례로 실행한다.
+`onnx` 가 없으면 ONNX 테스트 1건은 자동으로 skip 된다(설치하려면 `pip install -e ".[onnx]"`).
