@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teul"
+version = "0.2.0"
+description = "PyTorch-embedded unit/frame checking and safety-graph DSL for Physical AI controllers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["torch>=2.5.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+onnx = ["onnx>=1.17", "onnxscript>=0.1"]
+
+[tool.setuptools.packages.find]
+include = ["teul*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
