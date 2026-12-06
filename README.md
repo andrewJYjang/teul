@@ -74,6 +74,9 @@ def pick(image: IMG, state: J6, prev_q: J6, offset: J6_DEG) -> J6:
 - 지연 예산을 타입으로 보장하는 Rust 런타임 (2단계)
 - ExecuTorch 경로는 코드만 있고 `executorch` 미설치 환경에서 미검증
 
+### 알려진 문제
+- numpy 미설치 환경에서 첫 import 시 torch의 NumPy 초기화 경고가 출력된다. 동작에는 영향이 없으며 0.2.1에서 정리 예정.
+
 ## 검증 환경
 
 Python 3.13, PyTorch 2.15.0 (CPU), onnx / onnxscript. `tests/` 21개 통과.
