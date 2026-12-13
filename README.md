@@ -49,7 +49,7 @@ def policy(image: IMG, state: J6): ...
             limits=SO101_LIMITS, max_joint_vel=3.0)
 def pick(image: IMG, state: J6, prev_q: J6, offset: J6_DEG) -> J6:
     return policy(image, state) + offset
-# TeulTypeError: mismatched units in operation: rad vs deg
+# TeulTypeError: 연산에서 단위가 다름: rad vs deg   (units differ: rad vs deg)
 ```
 
 Route it through `convert(offset, "rad")` and it passes, with the conversion factor
